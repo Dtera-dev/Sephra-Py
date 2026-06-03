@@ -2,7 +2,6 @@
 # Sephra-Py: Singularity-Tolerant Numeric Framework
 
 ---
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/status-stable-green.svg)]()
 
@@ -48,10 +47,6 @@ print(y * 0)    # 5
 
 ```
 
-### 📜 License
-
-MIT License.
-
 </details>
 
 ---
@@ -94,10 +89,6 @@ print(y)        # ↯(5)
 print(y * 0)    # 5
 
 ```
-
-### 📜 مجوز
-
-MIT (استفاده و تغییر آزاد است).
 
 </div>
 </details>
